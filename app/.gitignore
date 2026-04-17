@@ -1,0 +1,8 @@
+# .gitignore
+__pycache__/
+venv/
+.env
+*.db
+app/static/results/*.png
+.vscode/
+.DS_Store

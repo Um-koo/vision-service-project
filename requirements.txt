@@ -1,0 +1,22 @@
+# 파일 위치: 프로젝트 최상위 루트 (./requirements.txt)
+# 역할: 프로젝트 구동에 필요한 파이썬 패키지 의존성 목록
+
+# [1] 웹 프레임워크 및 서버
+fastapi                # 비동기 API 프레임워크
+uvicorn[standard]      # 고성능 ASGI 서버 (표준 라이브러리 포함)
+python-multipart       # 파일 업로드 처리를 위한 라이브러리
+
+# [2] AI 및 딥러닝 (CPU 전용 최적화)
+# --index-url 옵션을 통해 용량이 큰 GPU 버전 대신 가벼운 CPU용 torch를 설치합니다.
+torch --index-url https://download.pytorch.org/whl/cpu
+torchvision --index-url https://download.pytorch.org/whl/cpu
+
+# [3] 이미지 처리 및 수치 계산
+numpy                  # 행렬 및 수치 계산
+opencv-python-headless # 서버 환경용 OpenCV (GUI 기능을 뺀 가벼운 버전)
+Pillow                 # 기본적인 이미지 처리 및 변환
+
+# [4] 데이터베이스 및 데이터 검증
+pydantic               # 데이터 모델링 및 유효성 검사
+sqlalchemy             # 파이썬 객체와 DB를 연결해주는 ORM
+psycopg2-binary        # PostgreSQL 데이터베이스 접속을 위한 드라이버
